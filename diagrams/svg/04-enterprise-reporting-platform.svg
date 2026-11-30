@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 610" width="1280" height="610" role="img" aria-labelledby="t d" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+<title id="t">Enterprise Reporting Platform</title>
+<desc id="d">ERP, CRM, HR and finance data is curated in a certified gold layer, exposed through shared semantic models with RLS and object-level security, and delivered through apps, paginated reports, subscriptions and embedded analytics to executives, business units, external customers and Excel users. Governance through deployment pipelines, endorsement, Purview, usage monitoring and Entra groups.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8C959F"/></marker><marker id="arrow-gov" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#BC4C00"/></marker></defs>
+<rect x="0" y="0" width="1280" height="610" fill="#FFFFFF"/>
+<text x="32" y="38" font-size="22" font-weight="700" fill="#1F2328">Enterprise Reporting Platform</text>
+<text x="32" y="62" font-size="13" fill="#57606A">Certified data, shared semantic models and governed delivery to internal and external audiences</text>
+<rect x="32.0" y="78" width="214.4" height="378" rx="10" fill="#FAFBFC" stroke="#D0D7DE"/>
+<text x="139.2" y="101" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="0.8" fill="#57606A">SOURCE SYSTEMS</text>
+<g><rect x="44.0" y="126.0" width="190.4" height="66" rx="8" fill="#F6F8FA" stroke="#57606A" stroke-width="1.2"/>
+<rect x="44.0" y="126.0" width="5" height="66" rx="2" fill="#57606A"/>
+<text x="58.0" y="148.0" font-size="13.5" font-weight="700" fill="#1F2328">ERP</text>
+<text x="58.0" y="166.0" font-size="11.5" fill="#57606A">Finance, supply chain</text>
+</g>
+<g><rect x="44.0" y="208.0" width="190.4" height="66" rx="8" fill="#F6F8FA" stroke="#57606A" stroke-width="1.2"/>
+<rect x="44.0" y="208.0" width="5" height="66" rx="2" fill="#57606A"/>
+<text x="58.0" y="230.0" font-size="13.5" font-weight="700" fill="#1F2328">CRM</text>
+<text x="58.0" y="248.0" font-size="11.5" fill="#57606A">Pipeline, accounts</text>
+</g>
+<g><rect x="44.0" y="290.0" width="190.4" height="66" rx="8" fill="#F6F8FA" stroke="#57606A" stroke-width="1.2"/>
+<rect x="44.0" y="290.0" width="5" height="66" rx="2" fill="#57606A"/>
+<text x="58.0" y="312.0" font-size="13.5" font-weight="700" fill="#1F2328">HR / payroll</text>
+<text x="58.0" y="330.0" font-size="11.5" fill="#57606A">Headcount, cost</text>
+</g>
+<g><rect x="44.0" y="372.0" width="190.4" height="66" rx="8" fill="#F6F8FA" stroke="#57606A" stroke-width="1.2"/>
+<rect x="44.0" y="372.0" width="5" height="66" rx="2" fill="#57606A"/>
+<text x="58.0" y="394.0" font-size="13.5" font-weight="700" fill="#1F2328">Operational apps</text>
+<text x="58.0" y="412.0" font-size="11.5" fill="#57606A">Product and usage data</text>
+</g>
+<rect x="282.4" y="78" width="214.4" height="378" rx="10" fill="#FAFBFC" stroke="#D0D7DE"/>
+<text x="389.6" y="101" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="0.8" fill="#57606A">DATA PLATFORM</text>
+<g><rect x="294.4" y="167.0" width="190.4" height="66" rx="8" fill="#EAF7F2" stroke="#1A7F64" stroke-width="1.2"/>
+<rect x="294.4" y="167.0" width="5" height="66" rx="2" fill="#1A7F64"/>
+<text x="308.4" y="189.0" font-size="13.5" font-weight="700" fill="#1F2328">Data contracts</text>
+<text x="308.4" y="207.0" font-size="11.5" fill="#57606A">Schema + SLA per gold</text>
+<text x="308.4" y="222.0" font-size="11.5" fill="#57606A">table</text>
+</g>
+<g><rect x="294.4" y="249.0" width="190.4" height="66" rx="8" fill="#EAF7F2" stroke="#1A7F64" stroke-width="1.2"/>
+<rect x="294.4" y="249.0" width="5" height="66" rx="2" fill="#1A7F64"/>
+<text x="308.4" y="271.0" font-size="13.5" font-weight="700" fill="#1F2328">Lakehouse / warehouse</text>
+<text x="308.4" y="289.0" font-size="11.5" fill="#57606A">Medallion, gold =</text>
+<text x="308.4" y="304.0" font-size="11.5" fill="#57606A">certified</text>
+</g>
+<g><rect x="294.4" y="331.0" width="190.4" height="66" rx="8" fill="#FFF8DB" stroke="#B08800" stroke-width="1.2"/>
+<rect x="294.4" y="331.0" width="5" height="66" rx="2" fill="#B08800"/>
+<text x="308.4" y="353.0" font-size="13.5" font-weight="700" fill="#1F2328">Conformed dimensions</text>
+<text x="308.4" y="371.0" font-size="11.5" fill="#57606A">Date, org, customer,</text>
+<text x="308.4" y="386.0" font-size="11.5" fill="#57606A">product</text>
+</g>
+<rect x="532.8" y="78" width="214.4" height="378" rx="10" fill="#FAFBFC" stroke="#D0D7DE"/>
+<text x="640.0" y="101" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="0.8" fill="#57606A">SEMANTIC LAYER</text>
+<g><rect x="544.8" y="167.0" width="190.4" height="66" rx="8" fill="#F6F1FF" stroke="#8250DF" stroke-width="1.2"/>
+<rect x="544.8" y="167.0" width="5" height="66" rx="2" fill="#8250DF"/>
+<text x="558.8" y="189.0" font-size="13.5" font-weight="700" fill="#1F2328">Security roles</text>
+<text x="558.8" y="207.0" font-size="11.5" fill="#57606A">RLS by org, OLS for</text>
+<text x="558.8" y="222.0" font-size="11.5" fill="#57606A">sensitive</text>
+</g>
+<g><rect x="544.8" y="249.0" width="190.4" height="66" rx="8" fill="#F6F1FF" stroke="#8250DF" stroke-width="1.2"/>
+<rect x="544.8" y="249.0" width="5" height="66" rx="2" fill="#8250DF"/>
+<text x="558.8" y="271.0" font-size="13.5" font-weight="700" fill="#1F2328">Shared semantic models</text>
+<text x="558.8" y="289.0" font-size="11.5" fill="#57606A">One model per domain,</text>
+<text x="558.8" y="304.0" font-size="11.5" fill="#57606A">reused</text>
+</g>
+<g><rect x="544.8" y="331.0" width="190.4" height="66" rx="8" fill="#F6F1FF" stroke="#8250DF" stroke-width="1.2"/>
+<rect x="544.8" y="331.0" width="5" height="66" rx="2" fill="#8250DF"/>
+<text x="558.8" y="353.0" font-size="13.5" font-weight="700" fill="#1F2328">Measure library</text>
+<text x="558.8" y="371.0" font-size="11.5" fill="#57606A">Calculation groups, KPI</text>
+<text x="558.8" y="386.0" font-size="11.5" fill="#57606A">definitions</text>
+</g>
+<rect x="783.2" y="78" width="214.4" height="378" rx="10" fill="#FAFBFC" stroke="#D0D7DE"/>
+<text x="890.4" y="101" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="0.8" fill="#57606A">DELIVERY</text>
+<g><rect x="795.2" y="126.0" width="190.4" height="66" rx="8" fill="#EDFAF0" stroke="#1F883D" stroke-width="1.2"/>
+<rect x="795.2" y="126.0" width="5" height="66" rx="2" fill="#1F883D"/>
+<text x="809.2" y="148.0" font-size="13.5" font-weight="700" fill="#1F2328">Org apps</text>
+<text x="809.2" y="166.0" font-size="11.5" fill="#57606A">Audience-based navigation</text>
+</g>
+<g><rect x="795.2" y="208.0" width="190.4" height="66" rx="8" fill="#EDFAF0" stroke="#1F883D" stroke-width="1.2"/>
+<rect x="795.2" y="208.0" width="5" height="66" rx="2" fill="#1F883D"/>
+<text x="809.2" y="230.0" font-size="13.5" font-weight="700" fill="#1F2328">Paginated reports</text>
+<text x="809.2" y="248.0" font-size="11.5" fill="#57606A">Statements, operational</text>
+<text x="809.2" y="263.0" font-size="11.5" fill="#57606A">lists</text>
+</g>
+<g><rect x="795.2" y="290.0" width="190.4" height="66" rx="8" fill="#EDFAF0" stroke="#1F883D" stroke-width="1.2"/>
+<rect x="795.2" y="290.0" width="5" height="66" rx="2" fill="#1F883D"/>
+<text x="809.2" y="312.0" font-size="13.5" font-weight="700" fill="#1F2328">Subscriptions + alerts</text>
+<text x="809.2" y="330.0" font-size="11.5" fill="#57606A">Email, Teams, data-driven</text>
+</g>
+<g><rect x="795.2" y="372.0" width="190.4" height="66" rx="8" fill="#EDFAF0" stroke="#1F883D" stroke-width="1.2"/>
+<rect x="795.2" y="372.0" width="5" height="66" rx="2" fill="#1F883D"/>
+<text x="809.2" y="394.0" font-size="13.5" font-weight="700" fill="#1F2328">Embedded analytics</text>
+<text x="809.2" y="412.0" font-size="11.5" fill="#57606A">Customer-facing,</text>
+<text x="809.2" y="427.0" font-size="11.5" fill="#57606A">per-tenant RLS</text>
+</g>
+<rect x="1033.6" y="78" width="214.4" height="378" rx="10" fill="#FAFBFC" stroke="#D0D7DE"/>
+<text x="1140.8" y="101" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="0.8" fill="#57606A">AUDIENCES</text>
+<g><rect x="1045.6" y="126.0" width="190.4" height="66" rx="8" fill="#F6F8FA" stroke="#57606A" stroke-width="1.2"/>
+<rect x="1045.6" y="126.0" width="5" height="66" rx="2" fill="#57606A"/>
+<text x="1059.6" y="148.0" font-size="13.5" font-weight="700" fill="#1F2328">Executives</text>
+<text x="1059.6" y="166.0" font-size="11.5" fill="#57606A">KPI scorecards, mobile</text>
+</g>
+<g><rect x="1045.6" y="208.0" width="190.4" height="66" rx="8" fill="#F6F8FA" stroke="#57606A" stroke-width="1.2"/>
+<rect x="1045.6" y="208.0" width="5" height="66" rx="2" fill="#57606A"/>
+<text x="1059.6" y="230.0" font-size="13.5" font-weight="700" fill="#1F2328">Business units</text>
+<text x="1059.6" y="248.0" font-size="11.5" fill="#57606A">Self-service on certified</text>
+<text x="1059.6" y="263.0" font-size="11.5" fill="#57606A">models</text>
+</g>
+<g><rect x="1045.6" y="290.0" width="190.4" height="66" rx="8" fill="#F6F8FA" stroke="#57606A" stroke-width="1.2"/>
+<rect x="1045.6" y="290.0" width="5" height="66" rx="2" fill="#57606A"/>
+<text x="1059.6" y="312.0" font-size="13.5" font-weight="700" fill="#1F2328">External customers</text>
+<text x="1059.6" y="330.0" font-size="11.5" fill="#57606A">In-product reports</text>
+</g>
+<g><rect x="1045.6" y="372.0" width="190.4" height="66" rx="8" fill="#F6F8FA" stroke="#57606A" stroke-width="1.2"/>
+<rect x="1045.6" y="372.0" width="5" height="66" rx="2" fill="#57606A"/>
+<text x="1059.6" y="394.0" font-size="13.5" font-weight="700" fill="#1F2328">Regulators + auditors</text>
+<text x="1059.6" y="412.0" font-size="11.5" fill="#57606A">Statements, controlled</text>
+<text x="1059.6" y="427.0" font-size="11.5" fill="#57606A">exports</text>
+</g>
+<path d="M234.4,159.0 L256.4,159.0 Q264.4,159.0 264.4,167.0 L264.4,274.0 Q264.4,282.0 272.4,282.0 L292.4,282.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M234.4,241.0 L256.4,241.0 Q264.4,241.0 264.4,249.0 L264.4,274.0 Q264.4,282.0 272.4,282.0 L292.4,282.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M234.4,323.0 L256.4,323.0 Q264.4,323.0 264.4,315.0 L264.4,290.0 Q264.4,282.0 272.4,282.0 L292.4,282.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M234.4,405.0 L256.4,405.0 Q264.4,405.0 264.4,397.0 L264.4,290.0 Q264.4,282.0 272.4,282.0 L292.4,282.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M389.6,315.0 L389.6,328.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M389.6,233.0 L389.6,246.0" fill="none" stroke="#8C959F" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<path d="M484.8,282.0 L542.8,282.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M484.8,364.0 L506.8,364.0 Q514.8,364.0 514.8,356.0 L514.8,290.0 Q514.8,282.0 522.8,282.0 L542.8,282.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M640.0,233.0 L640.0,246.0" fill="none" stroke="#8C959F" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<path d="M640.0,331.0 L640.0,318.0" fill="none" stroke="#8C959F" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<path d="M735.2,282.0 L757.2,282.0 Q765.2,282.0 765.2,274.0 L765.2,167.0 Q765.2,159.0 773.2,159.0 L793.2,159.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M735.2,282.0 L757.2,282.0 Q765.2,282.0 765.2,274.0 L765.2,249.0 Q765.2,241.0 773.2,241.0 L793.2,241.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M735.2,282.0 L757.2,282.0 Q765.2,282.0 765.2,290.0 L765.2,315.0 Q765.2,323.0 773.2,323.0 L793.2,323.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M735.2,282.0 L757.2,282.0 Q765.2,282.0 765.2,290.0 L765.2,397.0 Q765.2,405.0 773.2,405.0 L793.2,405.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M985.6,159.0 L1043.6,159.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M985.6,159.0 L1007.6,159.0 Q1015.6,159.0 1015.6,167.0 L1015.6,233.0 Q1015.6,241.0 1023.6,241.0 L1043.6,241.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M985.6,405.0 L1007.6,405.0 Q1015.6,405.0 1015.6,397.0 L1015.6,331.0 Q1015.6,323.0 1023.6,323.0 L1043.6,323.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M985.6,241.0 L1043.6,241.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M985.6,323.0 L1007.6,323.0 Q1015.6,323.0 1015.6,315.0 L1015.6,167.0 Q1015.6,159.0 1023.6,159.0 L1043.6,159.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M985.6,241.0 L1007.6,241.0 Q1015.6,241.0 1015.6,249.0 L1015.6,397.0 Q1015.6,405.0 1023.6,405.0 L1043.6,405.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="32" y="482" width="1216" height="92" rx="10" fill="#FFF4EC" stroke="#BC4C00" stroke-dasharray="6 4"/>
+<text x="48" y="504" font-size="12" font-weight="700" letter-spacing="0.8" fill="#BC4C00">SECURITY, GOVERNANCE AND OPERATIONS</text>
+<rect x="48.0" y="516" width="227.2" height="46" rx="7" fill="#FFFFFF" stroke="#BC4C00" stroke-width="1"/>
+<text x="58.0" y="535" font-size="12.5" font-weight="700" fill="#1F2328">Dev / Test / Prod</text>
+<text x="58.0" y="552" font-size="11" fill="#57606A">Deployment pipelines, Git, PR review</text>
+<rect x="287.2" y="516" width="227.2" height="46" rx="7" fill="#FFFFFF" stroke="#BC4C00" stroke-width="1"/>
+<text x="297.2" y="535" font-size="12.5" font-weight="700" fill="#1F2328">Endorsement</text>
+<text x="297.2" y="552" font-size="11" fill="#57606A">Promoted and certified content</text>
+<rect x="526.4" y="516" width="227.2" height="46" rx="7" fill="#FFFFFF" stroke="#BC4C00" stroke-width="1"/>
+<text x="536.4" y="535" font-size="12.5" font-weight="700" fill="#1F2328">Purview</text>
+<text x="536.4" y="552" font-size="11" fill="#57606A">Lineage, sensitivity labels, DLP</text>
+<rect x="765.6" y="516" width="227.2" height="46" rx="7" fill="#FFFFFF" stroke="#BC4C00" stroke-width="1"/>
+<text x="775.6" y="535" font-size="12.5" font-weight="700" fill="#1F2328">Usage + adoption</text>
+<text x="775.6" y="552" font-size="11" fill="#57606A">Activity log, unused content cleanup</text>
+<rect x="1004.8" y="516" width="227.2" height="46" rx="7" fill="#FFFFFF" stroke="#BC4C00" stroke-width="1"/>
+<text x="1014.8" y="535" font-size="12.5" font-weight="700" fill="#1F2328">Entra groups</text>
+<text x="1014.8" y="552" font-size="11" fill="#57606A">Roles and RLS via groups, not users</text>
+<text x="1248" y="600" text-anchor="end" font-size="11" fill="#57606A">Solid arrow: data flow. Dashed arrow: metadata, control or feedback flow.</text>
+</svg>

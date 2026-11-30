@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 610" width="1280" height="610" role="img" aria-labelledby="t d" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+<title id="t">Lakehouse Architecture</title>
+<desc id="d">Batch, CDC and streaming ingestion land data in object storage using an open table format with a shared catalog. Spark, SQL and ML engines compute on the same tables and serve BI, notebooks and reverse ETL. Governance covers access control, lineage, data quality, secrets and cost.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8C959F"/></marker><marker id="arrow-gov" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#BC4C00"/></marker></defs>
+<rect x="0" y="0" width="1280" height="610" fill="#FFFFFF"/>
+<text x="32" y="38" font-size="22" font-weight="700" fill="#1F2328">Lakehouse Architecture</text>
+<text x="32" y="62" font-size="13" fill="#57606A">Open table format on object storage: one copy of data for BI, SQL, streaming and machine learning</text>
+<rect x="32.0" y="78" width="214.4" height="378" rx="10" fill="#FAFBFC" stroke="#D0D7DE"/>
+<text x="139.2" y="101" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="0.8" fill="#57606A">SOURCES</text>
+<g><rect x="44.0" y="126.0" width="190.4" height="66" rx="8" fill="#F6F8FA" stroke="#57606A" stroke-width="1.2"/>
+<rect x="44.0" y="126.0" width="5" height="66" rx="2" fill="#57606A"/>
+<text x="58.0" y="148.0" font-size="13.5" font-weight="700" fill="#1F2328">OLTP databases</text>
+<text x="58.0" y="166.0" font-size="11.5" fill="#57606A">Orders, customers,</text>
+<text x="58.0" y="181.0" font-size="11.5" fill="#57606A">inventory</text>
+</g>
+<g><rect x="44.0" y="208.0" width="190.4" height="66" rx="8" fill="#F6F8FA" stroke="#57606A" stroke-width="1.2"/>
+<rect x="44.0" y="208.0" width="5" height="66" rx="2" fill="#57606A"/>
+<text x="58.0" y="230.0" font-size="13.5" font-weight="700" fill="#1F2328">SaaS applications</text>
+<text x="58.0" y="248.0" font-size="11.5" fill="#57606A">CRM, finance, support</text>
+</g>
+<g><rect x="44.0" y="290.0" width="190.4" height="66" rx="8" fill="#F6F8FA" stroke="#57606A" stroke-width="1.2"/>
+<rect x="44.0" y="290.0" width="5" height="66" rx="2" fill="#57606A"/>
+<text x="58.0" y="312.0" font-size="13.5" font-weight="700" fill="#1F2328">Files and partners</text>
+<text x="58.0" y="330.0" font-size="11.5" fill="#57606A">CSV, JSON, Parquet feeds</text>
+</g>
+<g><rect x="44.0" y="372.0" width="190.4" height="66" rx="8" fill="#F6F8FA" stroke="#57606A" stroke-width="1.2"/>
+<rect x="44.0" y="372.0" width="5" height="66" rx="2" fill="#57606A"/>
+<text x="58.0" y="394.0" font-size="13.5" font-weight="700" fill="#1F2328">Event streams</text>
+<text x="58.0" y="412.0" font-size="11.5" fill="#57606A">Clickstream, IoT, logs</text>
+</g>
+<rect x="282.4" y="78" width="214.4" height="378" rx="10" fill="#FAFBFC" stroke="#D0D7DE"/>
+<text x="389.6" y="101" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="0.8" fill="#57606A">INGESTION</text>
+<g><rect x="294.4" y="167.0" width="190.4" height="66" rx="8" fill="#EEF5FF" stroke="#0969DA" stroke-width="1.2"/>
+<rect x="294.4" y="167.0" width="5" height="66" rx="2" fill="#0969DA"/>
+<text x="308.4" y="189.0" font-size="13.5" font-weight="700" fill="#1F2328">Batch ELT</text>
+<text x="308.4" y="207.0" font-size="11.5" fill="#57606A">Scheduled copy, watermark</text>
+<text x="308.4" y="222.0" font-size="11.5" fill="#57606A">loads</text>
+</g>
+<g><rect x="294.4" y="249.0" width="190.4" height="66" rx="8" fill="#EEF5FF" stroke="#0969DA" stroke-width="1.2"/>
+<rect x="294.4" y="249.0" width="5" height="66" rx="2" fill="#0969DA"/>
+<text x="308.4" y="271.0" font-size="13.5" font-weight="700" fill="#1F2328">Change data capture</text>
+<text x="308.4" y="289.0" font-size="11.5" fill="#57606A">Log-based CDC, mirroring</text>
+</g>
+<g><rect x="294.4" y="331.0" width="190.4" height="66" rx="8" fill="#EEF5FF" stroke="#0969DA" stroke-width="1.2"/>
+<rect x="294.4" y="331.0" width="5" height="66" rx="2" fill="#0969DA"/>
+<text x="308.4" y="353.0" font-size="13.5" font-weight="700" fill="#1F2328">Streaming</text>
+<text x="308.4" y="371.0" font-size="11.5" fill="#57606A">Kafka / Event Hubs,</text>
+<text x="308.4" y="386.0" font-size="11.5" fill="#57606A">micro-batch</text>
+</g>
+<rect x="532.8" y="78" width="214.4" height="378" rx="10" fill="#FAFBFC" stroke="#D0D7DE"/>
+<text x="640.0" y="101" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="0.8" fill="#57606A">STORAGE LAYER</text>
+<g><rect x="544.8" y="167.0" width="190.4" height="66" rx="8" fill="#EAF7F2" stroke="#1A7F64" stroke-width="1.2"/>
+<rect x="544.8" y="167.0" width="5" height="66" rx="2" fill="#1A7F64"/>
+<text x="558.8" y="189.0" font-size="13.5" font-weight="700" fill="#1F2328">Object storage</text>
+<text x="558.8" y="207.0" font-size="11.5" fill="#57606A">ADLS Gen2 / S3 / OneLake</text>
+</g>
+<g><rect x="544.8" y="249.0" width="190.4" height="66" rx="8" fill="#EAF7F2" stroke="#1A7F64" stroke-width="1.2"/>
+<rect x="544.8" y="249.0" width="5" height="66" rx="2" fill="#1A7F64"/>
+<text x="558.8" y="271.0" font-size="13.5" font-weight="700" fill="#1F2328">Open table format</text>
+<text x="558.8" y="289.0" font-size="11.5" fill="#57606A">Delta / Iceberg: ACID,</text>
+<text x="558.8" y="304.0" font-size="11.5" fill="#57606A">time travel</text>
+</g>
+<g><rect x="544.8" y="331.0" width="190.4" height="66" rx="8" fill="#EAF7F2" stroke="#1A7F64" stroke-width="1.2"/>
+<rect x="544.8" y="331.0" width="5" height="66" rx="2" fill="#1A7F64"/>
+<text x="558.8" y="353.0" font-size="13.5" font-weight="700" fill="#1F2328">Catalog / metastore</text>
+<text x="558.8" y="371.0" font-size="11.5" fill="#57606A">Tables, schemas,</text>
+<text x="558.8" y="386.0" font-size="11.5" fill="#57606A">permissions</text>
+</g>
+<rect x="783.2" y="78" width="214.4" height="378" rx="10" fill="#FAFBFC" stroke="#D0D7DE"/>
+<text x="890.4" y="101" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="0.8" fill="#57606A">COMPUTE ENGINES</text>
+<g><rect x="795.2" y="167.0" width="190.4" height="66" rx="8" fill="#F4F0FC" stroke="#6639BA" stroke-width="1.2"/>
+<rect x="795.2" y="167.0" width="5" height="66" rx="2" fill="#6639BA"/>
+<text x="809.2" y="189.0" font-size="13.5" font-weight="700" fill="#1F2328">Spark</text>
+<text x="809.2" y="207.0" font-size="11.5" fill="#57606A">Batch + structured</text>
+<text x="809.2" y="222.0" font-size="11.5" fill="#57606A">streaming</text>
+</g>
+<g><rect x="795.2" y="249.0" width="190.4" height="66" rx="8" fill="#F4F0FC" stroke="#6639BA" stroke-width="1.2"/>
+<rect x="795.2" y="249.0" width="5" height="66" rx="2" fill="#6639BA"/>
+<text x="809.2" y="271.0" font-size="13.5" font-weight="700" fill="#1F2328">SQL engine</text>
+<text x="809.2" y="289.0" font-size="11.5" fill="#57606A">Warehouse / serverless SQL</text>
+</g>
+<g><rect x="795.2" y="331.0" width="190.4" height="66" rx="8" fill="#F4F0FC" stroke="#6639BA" stroke-width="1.2"/>
+<rect x="795.2" y="331.0" width="5" height="66" rx="2" fill="#6639BA"/>
+<text x="809.2" y="353.0" font-size="13.5" font-weight="700" fill="#1F2328">ML runtime</text>
+<text x="809.2" y="371.0" font-size="11.5" fill="#57606A">Feature engineering,</text>
+<text x="809.2" y="386.0" font-size="11.5" fill="#57606A">training</text>
+</g>
+<rect x="1033.6" y="78" width="214.4" height="378" rx="10" fill="#FAFBFC" stroke="#D0D7DE"/>
+<text x="1140.8" y="101" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="0.8" fill="#57606A">SERVING</text>
+<g><rect x="1045.6" y="167.0" width="190.4" height="66" rx="8" fill="#EDFAF0" stroke="#1F883D" stroke-width="1.2"/>
+<rect x="1045.6" y="167.0" width="5" height="66" rx="2" fill="#1F883D"/>
+<text x="1059.6" y="189.0" font-size="13.5" font-weight="700" fill="#1F2328">BI semantic layer</text>
+<text x="1059.6" y="207.0" font-size="11.5" fill="#57606A">Power BI, Looker, Tableau</text>
+</g>
+<g><rect x="1045.6" y="249.0" width="190.4" height="66" rx="8" fill="#EDFAF0" stroke="#1F883D" stroke-width="1.2"/>
+<rect x="1045.6" y="249.0" width="5" height="66" rx="2" fill="#1F883D"/>
+<text x="1059.6" y="271.0" font-size="13.5" font-weight="700" fill="#1F2328">Notebooks</text>
+<text x="1059.6" y="289.0" font-size="11.5" fill="#57606A">Exploration, data science</text>
+</g>
+<g><rect x="1045.6" y="331.0" width="190.4" height="66" rx="8" fill="#EDFAF0" stroke="#1F883D" stroke-width="1.2"/>
+<rect x="1045.6" y="331.0" width="5" height="66" rx="2" fill="#1F883D"/>
+<text x="1059.6" y="353.0" font-size="13.5" font-weight="700" fill="#1F2328">Reverse ETL / APIs</text>
+<text x="1059.6" y="371.0" font-size="11.5" fill="#57606A">Scores and segments to</text>
+<text x="1059.6" y="386.0" font-size="11.5" fill="#57606A">apps</text>
+</g>
+<path d="M234.4,159.0 L256.4,159.0 Q264.4,159.0 264.4,167.0 L264.4,274.0 Q264.4,282.0 272.4,282.0 L292.4,282.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M234.4,241.0 L256.4,241.0 Q264.4,241.0 264.4,233.0 L264.4,208.0 Q264.4,200.0 272.4,200.0 L292.4,200.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M234.4,323.0 L256.4,323.0 Q264.4,323.0 264.4,315.0 L264.4,208.0 Q264.4,200.0 272.4,200.0 L292.4,200.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M234.4,405.0 L256.4,405.0 Q264.4,405.0 264.4,397.0 L264.4,372.0 Q264.4,364.0 272.4,364.0 L292.4,364.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M484.8,200.0 L542.8,200.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M484.8,282.0 L542.8,282.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M484.8,364.0 L506.8,364.0 Q514.8,364.0 514.8,356.0 L514.8,290.0 Q514.8,282.0 522.8,282.0 L542.8,282.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M640.0,233.0 L640.0,246.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M640.0,315.0 L640.0,328.0" fill="none" stroke="#8C959F" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<path d="M735.2,282.0 L757.2,282.0 Q765.2,282.0 765.2,274.0 L765.2,208.0 Q765.2,200.0 773.2,200.0 L793.2,200.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M735.2,282.0 L793.2,282.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M735.2,282.0 L757.2,282.0 Q765.2,282.0 765.2,290.0 L765.2,356.0 Q765.2,364.0 773.2,364.0 L793.2,364.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M735.2,364.0 L757.2,364.0 Q765.2,364.0 765.2,356.0 L765.2,290.0 Q765.2,282.0 773.2,282.0 L793.2,282.0" fill="none" stroke="#8C959F" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<path d="M985.6,282.0 L1007.6,282.0 Q1015.6,282.0 1015.6,274.0 L1015.6,208.0 Q1015.6,200.0 1023.6,200.0 L1043.6,200.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M985.6,200.0 L1007.6,200.0 Q1015.6,200.0 1015.6,208.0 L1015.6,274.0 Q1015.6,282.0 1023.6,282.0 L1043.6,282.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M985.6,364.0 L1043.6,364.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="32" y="482" width="1216" height="92" rx="10" fill="#FFF4EC" stroke="#BC4C00" stroke-dasharray="6 4"/>
+<text x="48" y="504" font-size="12" font-weight="700" letter-spacing="0.8" fill="#BC4C00">SECURITY, GOVERNANCE AND OPERATIONS</text>
+<rect x="48.0" y="516" width="227.2" height="46" rx="7" fill="#FFFFFF" stroke="#BC4C00" stroke-width="1"/>
+<text x="58.0" y="535" font-size="12.5" font-weight="700" fill="#1F2328">Access control</text>
+<text x="58.0" y="552" font-size="11" fill="#57606A">RBAC/ABAC, row + column security</text>
+<rect x="287.2" y="516" width="227.2" height="46" rx="7" fill="#FFFFFF" stroke="#BC4C00" stroke-width="1"/>
+<text x="297.2" y="535" font-size="12.5" font-weight="700" fill="#1F2328">Lineage</text>
+<text x="297.2" y="552" font-size="11" fill="#57606A">Column-level, catalog-integrated</text>
+<rect x="526.4" y="516" width="227.2" height="46" rx="7" fill="#FFFFFF" stroke="#BC4C00" stroke-width="1"/>
+<text x="536.4" y="535" font-size="12.5" font-weight="700" fill="#1F2328">Data quality</text>
+<text x="536.4" y="552" font-size="11" fill="#57606A">Expectations, quarantine tables</text>
+<rect x="765.6" y="516" width="227.2" height="46" rx="7" fill="#FFFFFF" stroke="#BC4C00" stroke-width="1"/>
+<text x="775.6" y="535" font-size="12.5" font-weight="700" fill="#1F2328">Secrets</text>
+<text x="775.6" y="552" font-size="11" fill="#57606A">Key Vault / secret manager</text>
+<rect x="1004.8" y="516" width="227.2" height="46" rx="7" fill="#FFFFFF" stroke="#BC4C00" stroke-width="1"/>
+<text x="1014.8" y="535" font-size="12.5" font-weight="700" fill="#1F2328">Cost controls</text>
+<text x="1014.8" y="552" font-size="11" fill="#57606A">Auto-pause, partitioning, compaction</text>
+<text x="1248" y="600" text-anchor="end" font-size="11" fill="#57606A">Solid arrow: data flow. Dashed arrow: metadata, control or feedback flow.</text>
+</svg>

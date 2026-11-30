@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 610" width="1280" height="610" role="img" aria-labelledby="t d" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+<title id="t">Customer Analytics Platform</title>
+<desc id="d">CRM, orders, support, digital events and marketing data are landed raw, resolved into a single customer identity with a golden record and identity graph, modeled into an SCD2 customer dimension, RFM and CLV metrics, churn scores and segments, and consumed through a Customer 360 report, CRM segment sync and churn alerts. Governance covers PII classification and masking, consent and retention, regional RLS and secrets.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8C959F"/></marker><marker id="arrow-gov" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#BC4C00"/></marker></defs>
+<rect x="0" y="0" width="1280" height="610" fill="#FFFFFF"/>
+<text x="32" y="38" font-size="22" font-weight="700" fill="#1F2328">Customer Analytics Platform</text>
+<text x="32" y="62" font-size="13" fill="#57606A">Customer 360: identity resolution, golden record, segmentation, lifetime value and churn</text>
+<rect x="32.0" y="78" width="214.4" height="378" rx="10" fill="#FAFBFC" stroke="#D0D7DE"/>
+<text x="139.2" y="101" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="0.8" fill="#57606A">SOURCES</text>
+<g><rect x="44.0" y="126.0" width="190.4" height="66" rx="8" fill="#F6F8FA" stroke="#57606A" stroke-width="1.2"/>
+<rect x="44.0" y="126.0" width="5" height="66" rx="2" fill="#57606A"/>
+<text x="58.0" y="148.0" font-size="13.5" font-weight="700" fill="#1F2328">CRM</text>
+<text x="58.0" y="166.0" font-size="11.5" fill="#57606A">Accounts, contacts, owners</text>
+</g>
+<g><rect x="44.0" y="208.0" width="190.4" height="66" rx="8" fill="#F6F8FA" stroke="#57606A" stroke-width="1.2"/>
+<rect x="44.0" y="208.0" width="5" height="66" rx="2" fill="#57606A"/>
+<text x="58.0" y="230.0" font-size="13.5" font-weight="700" fill="#1F2328">Orders / POS</text>
+<text x="58.0" y="248.0" font-size="11.5" fill="#57606A">Transactions, returns</text>
+</g>
+<g><rect x="44.0" y="290.0" width="190.4" height="66" rx="8" fill="#F6F8FA" stroke="#57606A" stroke-width="1.2"/>
+<rect x="44.0" y="290.0" width="5" height="66" rx="2" fill="#57606A"/>
+<text x="58.0" y="312.0" font-size="13.5" font-weight="700" fill="#1F2328">Support</text>
+<text x="58.0" y="330.0" font-size="11.5" fill="#57606A">Tickets, CSAT, NPS</text>
+</g>
+<g><rect x="44.0" y="372.0" width="190.4" height="66" rx="8" fill="#F6F8FA" stroke="#57606A" stroke-width="1.2"/>
+<rect x="44.0" y="372.0" width="5" height="66" rx="2" fill="#57606A"/>
+<text x="58.0" y="394.0" font-size="13.5" font-weight="700" fill="#1F2328">Web + app events</text>
+<text x="58.0" y="412.0" font-size="11.5" fill="#57606A">Logins, product usage</text>
+</g>
+<rect x="282.4" y="78" width="214.4" height="378" rx="10" fill="#FAFBFC" stroke="#D0D7DE"/>
+<text x="389.6" y="101" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="0.8" fill="#57606A">LAND (BRONZE)</text>
+<g><rect x="294.4" y="208.0" width="190.4" height="66" rx="8" fill="#FBF1E6" stroke="#9A5B13" stroke-width="1.2"/>
+<rect x="294.4" y="208.0" width="5" height="66" rx="2" fill="#9A5B13"/>
+<text x="308.4" y="230.0" font-size="13.5" font-weight="700" fill="#1F2328">Raw entity tables</text>
+<text x="308.4" y="248.0" font-size="11.5" fill="#57606A">Per source, append-only</text>
+</g>
+<g><rect x="294.4" y="290.0" width="190.4" height="66" rx="8" fill="#FBF1E6" stroke="#9A5B13" stroke-width="1.2"/>
+<rect x="294.4" y="290.0" width="5" height="66" rx="2" fill="#9A5B13"/>
+<text x="308.4" y="312.0" font-size="13.5" font-weight="700" fill="#1F2328">Event tables</text>
+<text x="308.4" y="330.0" font-size="11.5" fill="#57606A">Partitioned by event date</text>
+</g>
+<rect x="532.8" y="78" width="214.4" height="378" rx="10" fill="#FAFBFC" stroke="#D0D7DE"/>
+<text x="640.0" y="101" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="0.8" fill="#57606A">IDENTITY</text>
+<g><rect x="544.8" y="167.0" width="190.4" height="66" rx="8" fill="#F3F4F6" stroke="#6E7781" stroke-width="1.2"/>
+<rect x="544.8" y="167.0" width="5" height="66" rx="2" fill="#6E7781"/>
+<text x="558.8" y="189.0" font-size="13.5" font-weight="700" fill="#1F2328">Match rules</text>
+<text x="558.8" y="207.0" font-size="11.5" fill="#57606A">Deterministic: customer</text>
+<text x="558.8" y="222.0" font-size="11.5" fill="#57606A">ID, hashed email</text>
+</g>
+<g><rect x="544.8" y="249.0" width="190.4" height="66" rx="8" fill="#F3F4F6" stroke="#6E7781" stroke-width="1.2"/>
+<rect x="544.8" y="249.0" width="5" height="66" rx="2" fill="#6E7781"/>
+<text x="558.8" y="271.0" font-size="13.5" font-weight="700" fill="#1F2328">Identity graph</text>
+<text x="558.8" y="289.0" font-size="11.5" fill="#57606A">Source IDs to one customer</text>
+<text x="558.8" y="304.0" font-size="11.5" fill="#57606A">key</text>
+</g>
+<g><rect x="544.8" y="331.0" width="190.4" height="66" rx="8" fill="#F3F4F6" stroke="#6E7781" stroke-width="1.2"/>
+<rect x="544.8" y="331.0" width="5" height="66" rx="2" fill="#6E7781"/>
+<text x="558.8" y="353.0" font-size="13.5" font-weight="700" fill="#1F2328">Golden record</text>
+<text x="558.8" y="371.0" font-size="11.5" fill="#57606A">Survivorship by source</text>
+<text x="558.8" y="386.0" font-size="11.5" fill="#57606A">priority</text>
+</g>
+<rect x="783.2" y="78" width="214.4" height="378" rx="10" fill="#FAFBFC" stroke="#D0D7DE"/>
+<text x="890.4" y="101" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="0.8" fill="#57606A">CUSTOMER GOLD</text>
+<g><rect x="795.2" y="126.0" width="190.4" height="66" rx="8" fill="#FFF8DB" stroke="#B08800" stroke-width="1.2"/>
+<rect x="795.2" y="126.0" width="5" height="66" rx="2" fill="#B08800"/>
+<text x="809.2" y="148.0" font-size="13.5" font-weight="700" fill="#1F2328">Customer dimension</text>
+<text x="809.2" y="166.0" font-size="11.5" fill="#57606A">SCD2, surrogate key</text>
+</g>
+<g><rect x="795.2" y="208.0" width="190.4" height="66" rx="8" fill="#FFF8DB" stroke="#B08800" stroke-width="1.2"/>
+<rect x="795.2" y="208.0" width="5" height="66" rx="2" fill="#B08800"/>
+<text x="809.2" y="230.0" font-size="13.5" font-weight="700" fill="#1F2328">RFM + CLV</text>
+<text x="809.2" y="248.0" font-size="11.5" fill="#57606A">Recency, frequency,</text>
+<text x="809.2" y="263.0" font-size="11.5" fill="#57606A">monetary, value</text>
+</g>
+<g><rect x="795.2" y="290.0" width="190.4" height="66" rx="8" fill="#FFF8DB" stroke="#B08800" stroke-width="1.2"/>
+<rect x="795.2" y="290.0" width="5" height="66" rx="2" fill="#B08800"/>
+<text x="809.2" y="312.0" font-size="13.5" font-weight="700" fill="#1F2328">Churn propensity</text>
+<text x="809.2" y="330.0" font-size="11.5" fill="#57606A">ML score, monthly refresh</text>
+</g>
+<g><rect x="795.2" y="372.0" width="190.4" height="66" rx="8" fill="#FFF8DB" stroke="#B08800" stroke-width="1.2"/>
+<rect x="795.2" y="372.0" width="5" height="66" rx="2" fill="#B08800"/>
+<text x="809.2" y="394.0" font-size="13.5" font-weight="700" fill="#1F2328">Segments</text>
+<text x="809.2" y="412.0" font-size="11.5" fill="#57606A">Rule + model based</text>
+</g>
+<rect x="1033.6" y="78" width="214.4" height="378" rx="10" fill="#FAFBFC" stroke="#D0D7DE"/>
+<text x="1140.8" y="101" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="0.8" fill="#57606A">CONSUME</text>
+<g><rect x="1045.6" y="167.0" width="190.4" height="66" rx="8" fill="#EDFAF0" stroke="#1F883D" stroke-width="1.2"/>
+<rect x="1045.6" y="167.0" width="5" height="66" rx="2" fill="#1F883D"/>
+<text x="1059.6" y="189.0" font-size="13.5" font-weight="700" fill="#1F2328">Customer 360 report</text>
+<text x="1059.6" y="207.0" font-size="11.5" fill="#57606A">Profile, history, health</text>
+</g>
+<g><rect x="1045.6" y="249.0" width="190.4" height="66" rx="8" fill="#EDFAF0" stroke="#1F883D" stroke-width="1.2"/>
+<rect x="1045.6" y="249.0" width="5" height="66" rx="2" fill="#1F883D"/>
+<text x="1059.6" y="271.0" font-size="13.5" font-weight="700" fill="#1F2328">CRM segment sync</text>
+<text x="1059.6" y="289.0" font-size="11.5" fill="#57606A">Lists for campaigns, CSM</text>
+</g>
+<g><rect x="1045.6" y="331.0" width="190.4" height="66" rx="8" fill="#EDFAF0" stroke="#1F883D" stroke-width="1.2"/>
+<rect x="1045.6" y="331.0" width="5" height="66" rx="2" fill="#1F883D"/>
+<text x="1059.6" y="353.0" font-size="13.5" font-weight="700" fill="#1F2328">Churn alerts</text>
+<text x="1059.6" y="371.0" font-size="11.5" fill="#57606A">At-risk accounts to owners</text>
+</g>
+<path d="M234.4,159.0 L256.4,159.0 Q264.4,159.0 264.4,167.0 L264.4,233.0 Q264.4,241.0 272.4,241.0 L292.4,241.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M234.4,241.0 L292.4,241.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M234.4,323.0 L256.4,323.0 Q264.4,323.0 264.4,315.0 L264.4,249.0 Q264.4,241.0 272.4,241.0 L292.4,241.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M234.4,405.0 L256.4,405.0 Q264.4,405.0 264.4,397.0 L264.4,331.0 Q264.4,323.0 272.4,323.0 L292.4,323.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M484.8,241.0 L506.8,241.0 Q514.8,241.0 514.8,233.0 L514.8,208.0 Q514.8,200.0 522.8,200.0 L542.8,200.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M484.8,323.0 L506.8,323.0 Q514.8,323.0 514.8,315.0 L514.8,208.0 Q514.8,200.0 522.8,200.0 L542.8,200.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M640.0,233.0 L640.0,246.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M640.0,315.0 L640.0,328.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M735.2,364.0 L757.2,364.0 Q765.2,364.0 765.2,356.0 L765.2,167.0 Q765.2,159.0 773.2,159.0 L793.2,159.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M890.4,192.0 L890.4,205.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M890.4,274.0 L890.4,287.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M890.4,356.0 L890.4,369.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M985.6,159.0 L1007.6,159.0 Q1015.6,159.0 1015.6,167.0 L1015.6,192.0 Q1015.6,200.0 1023.6,200.0 L1043.6,200.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M985.6,241.0 L1007.6,241.0 Q1015.6,241.0 1015.6,233.0 L1015.6,208.0 Q1015.6,200.0 1023.6,200.0 L1043.6,200.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M985.6,405.0 L1007.6,405.0 Q1015.6,405.0 1015.6,397.0 L1015.6,290.0 Q1015.6,282.0 1023.6,282.0 L1043.6,282.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M985.6,323.0 L1007.6,323.0 Q1015.6,323.0 1015.6,331.0 L1015.6,356.0 Q1015.6,364.0 1023.6,364.0 L1043.6,364.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="32" y="482" width="1216" height="92" rx="10" fill="#FFF4EC" stroke="#BC4C00" stroke-dasharray="6 4"/>
+<text x="48" y="504" font-size="12" font-weight="700" letter-spacing="0.8" fill="#BC4C00">SECURITY, GOVERNANCE AND OPERATIONS</text>
+<rect x="48.0" y="516" width="227.2" height="46" rx="7" fill="#FFFFFF" stroke="#BC4C00" stroke-width="1"/>
+<text x="58.0" y="535" font-size="12.5" font-weight="700" fill="#1F2328">PII classification</text>
+<text x="58.0" y="552" font-size="11" fill="#57606A">Purview labels, column masking</text>
+<rect x="287.2" y="516" width="227.2" height="46" rx="7" fill="#FFFFFF" stroke="#BC4C00" stroke-width="1"/>
+<text x="297.2" y="535" font-size="12.5" font-weight="700" fill="#1F2328">Consent + retention</text>
+<text x="297.2" y="552" font-size="11" fill="#57606A">Opt-out flags, erasure requests</text>
+<rect x="526.4" y="516" width="227.2" height="46" rx="7" fill="#FFFFFF" stroke="#BC4C00" stroke-width="1"/>
+<text x="536.4" y="535" font-size="12.5" font-weight="700" fill="#1F2328">Regional RLS</text>
+<text x="536.4" y="552" font-size="11" fill="#57606A">Users see their region / book</text>
+<rect x="765.6" y="516" width="227.2" height="46" rx="7" fill="#FFFFFF" stroke="#BC4C00" stroke-width="1"/>
+<text x="775.6" y="535" font-size="12.5" font-weight="700" fill="#1F2328">Key Vault</text>
+<text x="775.6" y="552" font-size="11" fill="#57606A">Hash salts, API secrets</text>
+<rect x="1004.8" y="516" width="227.2" height="46" rx="7" fill="#FFFFFF" stroke="#BC4C00" stroke-width="1"/>
+<text x="1014.8" y="535" font-size="12.5" font-weight="700" fill="#1F2328">Match QA</text>
+<text x="1014.8" y="552" font-size="11" fill="#57606A">Over/under-merge rate monitoring</text>
+<text x="1248" y="600" text-anchor="end" font-size="11" fill="#57606A">Solid arrow: data flow. Dashed arrow: metadata, control or feedback flow.</text>
+</svg>

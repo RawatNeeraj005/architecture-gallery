@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 610" width="1280" height="610" role="img" aria-labelledby="t d" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+<title id="t">Financial Analytics Platform</title>
+<desc id="d">General ledger journals, sub-ledgers, budget and forecast, FX rates and chart-of-accounts mappings are ingested with control totals, conformed in silver, modeled as a GL fact with account, entity and cost-center hierarchies, budget and FX facts in gold, served through a financial semantic model with time intelligence and currency conversion, and consumed as variance dashboards, paginated statements and Excel. Governance covers entity RLS, reconciliation audit trail, close-calendar SLAs, Key Vault and lineage.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8C959F"/></marker><marker id="arrow-gov" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#BC4C00"/></marker></defs>
+<rect x="0" y="0" width="1280" height="610" fill="#FFFFFF"/>
+<text x="32" y="38" font-size="22" font-weight="700" fill="#1F2328">Financial Analytics Platform</text>
+<text x="32" y="62" font-size="13" fill="#57606A">GL-reconciled reporting: P&amp;L, balance sheet, budget vs actual and multi-currency consolidation</text>
+<rect x="32.0" y="78" width="214.4" height="378" rx="10" fill="#FAFBFC" stroke="#D0D7DE"/>
+<text x="139.2" y="101" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="0.8" fill="#57606A">SOURCES</text>
+<g><rect x="44.0" y="126.0" width="190.4" height="66" rx="8" fill="#F6F8FA" stroke="#57606A" stroke-width="1.2"/>
+<rect x="44.0" y="126.0" width="5" height="66" rx="2" fill="#57606A"/>
+<text x="58.0" y="148.0" font-size="13.5" font-weight="700" fill="#1F2328">ERP general ledger</text>
+<text x="58.0" y="166.0" font-size="11.5" fill="#57606A">Journal lines, periods</text>
+</g>
+<g><rect x="44.0" y="208.0" width="190.4" height="66" rx="8" fill="#F6F8FA" stroke="#57606A" stroke-width="1.2"/>
+<rect x="44.0" y="208.0" width="5" height="66" rx="2" fill="#57606A"/>
+<text x="58.0" y="230.0" font-size="13.5" font-weight="700" fill="#1F2328">Sub-ledgers</text>
+<text x="58.0" y="248.0" font-size="11.5" fill="#57606A">AP, AR, fixed assets</text>
+</g>
+<g><rect x="44.0" y="290.0" width="190.4" height="66" rx="8" fill="#F6F8FA" stroke="#57606A" stroke-width="1.2"/>
+<rect x="44.0" y="290.0" width="5" height="66" rx="2" fill="#57606A"/>
+<text x="58.0" y="312.0" font-size="13.5" font-weight="700" fill="#1F2328">Budget + forecast</text>
+<text x="58.0" y="330.0" font-size="11.5" fill="#57606A">Planning tool / controlled</text>
+<text x="58.0" y="345.0" font-size="11.5" fill="#57606A">Excel</text>
+</g>
+<g><rect x="44.0" y="372.0" width="190.4" height="66" rx="8" fill="#F6F8FA" stroke="#57606A" stroke-width="1.2"/>
+<rect x="44.0" y="372.0" width="5" height="66" rx="2" fill="#57606A"/>
+<text x="58.0" y="394.0" font-size="13.5" font-weight="700" fill="#1F2328">FX + master data</text>
+<text x="58.0" y="412.0" font-size="11.5" fill="#57606A">Rates, chart-of-accounts</text>
+<text x="58.0" y="427.0" font-size="11.5" fill="#57606A">map</text>
+</g>
+<rect x="282.4" y="78" width="214.4" height="378" rx="10" fill="#FAFBFC" stroke="#D0D7DE"/>
+<text x="389.6" y="101" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="0.8" fill="#57606A">INGEST + CONTROL</text>
+<g><rect x="294.4" y="167.0" width="190.4" height="66" rx="8" fill="#EEF5FF" stroke="#0969DA" stroke-width="1.2"/>
+<rect x="294.4" y="167.0" width="5" height="66" rx="2" fill="#0969DA"/>
+<text x="308.4" y="189.0" font-size="13.5" font-weight="700" fill="#1F2328">Close-aware pipelines</text>
+<text x="308.4" y="207.0" font-size="11.5" fill="#57606A">Daily + period-close runs</text>
+</g>
+<g><rect x="294.4" y="249.0" width="190.4" height="66" rx="8" fill="#EEF5FF" stroke="#0969DA" stroke-width="1.2"/>
+<rect x="294.4" y="249.0" width="5" height="66" rx="2" fill="#0969DA"/>
+<text x="308.4" y="271.0" font-size="13.5" font-weight="700" fill="#1F2328">Control totals</text>
+<text x="308.4" y="289.0" font-size="11.5" fill="#57606A">Debits = credits, counts</text>
+<text x="308.4" y="304.0" font-size="11.5" fill="#57606A">per period</text>
+</g>
+<g><rect x="294.4" y="331.0" width="190.4" height="66" rx="8" fill="#EEF5FF" stroke="#0969DA" stroke-width="1.2"/>
+<rect x="294.4" y="331.0" width="5" height="66" rx="2" fill="#0969DA"/>
+<text x="308.4" y="353.0" font-size="13.5" font-weight="700" fill="#1F2328">Mapping tables</text>
+<text x="308.4" y="371.0" font-size="11.5" fill="#57606A">Versioned CoA + entity map</text>
+</g>
+<rect x="532.8" y="78" width="214.4" height="378" rx="10" fill="#FAFBFC" stroke="#D0D7DE"/>
+<text x="640.0" y="101" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="0.8" fill="#57606A">FINANCE MODEL</text>
+<g><rect x="544.8" y="126.0" width="190.4" height="66" rx="8" fill="#FFF8DB" stroke="#B08800" stroke-width="1.2"/>
+<rect x="544.8" y="126.0" width="5" height="66" rx="2" fill="#B08800"/>
+<text x="558.8" y="148.0" font-size="13.5" font-weight="700" fill="#1F2328">GL fact</text>
+<text x="558.8" y="166.0" font-size="11.5" fill="#57606A">Journal grain, local +</text>
+<text x="558.8" y="181.0" font-size="11.5" fill="#57606A">group currency</text>
+</g>
+<g><rect x="544.8" y="208.0" width="190.4" height="66" rx="8" fill="#FFF8DB" stroke="#B08800" stroke-width="1.2"/>
+<rect x="544.8" y="208.0" width="5" height="66" rx="2" fill="#B08800"/>
+<text x="558.8" y="230.0" font-size="13.5" font-weight="700" fill="#1F2328">Hierarchies</text>
+<text x="558.8" y="248.0" font-size="11.5" fill="#57606A">Account, entity, cost</text>
+<text x="558.8" y="263.0" font-size="11.5" fill="#57606A">center (ragged)</text>
+</g>
+<g><rect x="544.8" y="290.0" width="190.4" height="66" rx="8" fill="#FFF8DB" stroke="#B08800" stroke-width="1.2"/>
+<rect x="544.8" y="290.0" width="5" height="66" rx="2" fill="#B08800"/>
+<text x="558.8" y="312.0" font-size="13.5" font-weight="700" fill="#1F2328">Budget + forecast fact</text>
+<text x="558.8" y="330.0" font-size="11.5" fill="#57606A">Version, scenario, period</text>
+</g>
+<g><rect x="544.8" y="372.0" width="190.4" height="66" rx="8" fill="#FFF8DB" stroke="#B08800" stroke-width="1.2"/>
+<rect x="544.8" y="372.0" width="5" height="66" rx="2" fill="#B08800"/>
+<text x="558.8" y="394.0" font-size="13.5" font-weight="700" fill="#1F2328">FX fact</text>
+<text x="558.8" y="412.0" font-size="11.5" fill="#57606A">Average + closing rates</text>
+</g>
+<rect x="783.2" y="78" width="214.4" height="378" rx="10" fill="#FAFBFC" stroke="#D0D7DE"/>
+<text x="890.4" y="101" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="0.8" fill="#57606A">SEMANTIC LAYER</text>
+<g><rect x="795.2" y="167.0" width="190.4" height="66" rx="8" fill="#F6F1FF" stroke="#8250DF" stroke-width="1.2"/>
+<rect x="795.2" y="167.0" width="5" height="66" rx="2" fill="#8250DF"/>
+<text x="809.2" y="189.0" font-size="13.5" font-weight="700" fill="#1F2328">Finance semantic model</text>
+<text x="809.2" y="207.0" font-size="11.5" fill="#57606A">P&amp;L, balance sheet, cash</text>
+<text x="809.2" y="222.0" font-size="11.5" fill="#57606A">flow</text>
+</g>
+<g><rect x="795.2" y="249.0" width="190.4" height="66" rx="8" fill="#F6F1FF" stroke="#8250DF" stroke-width="1.2"/>
+<rect x="795.2" y="249.0" width="5" height="66" rx="2" fill="#8250DF"/>
+<text x="809.2" y="271.0" font-size="13.5" font-weight="700" fill="#1F2328">Time intelligence</text>
+<text x="809.2" y="289.0" font-size="11.5" fill="#57606A">MTD, YTD, prior year,</text>
+<text x="809.2" y="304.0" font-size="11.5" fill="#57606A">rolling 12</text>
+</g>
+<g><rect x="795.2" y="331.0" width="190.4" height="66" rx="8" fill="#F6F1FF" stroke="#8250DF" stroke-width="1.2"/>
+<rect x="795.2" y="331.0" width="5" height="66" rx="2" fill="#8250DF"/>
+<text x="809.2" y="353.0" font-size="13.5" font-weight="700" fill="#1F2328">Currency conversion</text>
+<text x="809.2" y="371.0" font-size="11.5" fill="#57606A">Reporting currency calc</text>
+<text x="809.2" y="386.0" font-size="11.5" fill="#57606A">group</text>
+</g>
+<rect x="1033.6" y="78" width="214.4" height="378" rx="10" fill="#FAFBFC" stroke="#D0D7DE"/>
+<text x="1140.8" y="101" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="0.8" fill="#57606A">CONSUME</text>
+<g><rect x="1045.6" y="167.0" width="190.4" height="66" rx="8" fill="#EDFAF0" stroke="#1F883D" stroke-width="1.2"/>
+<rect x="1045.6" y="167.0" width="5" height="66" rx="2" fill="#1F883D"/>
+<text x="1059.6" y="189.0" font-size="13.5" font-weight="700" fill="#1F2328">Variance dashboards</text>
+<text x="1059.6" y="207.0" font-size="11.5" fill="#57606A">Actual vs budget vs</text>
+<text x="1059.6" y="222.0" font-size="11.5" fill="#57606A">forecast</text>
+</g>
+<g><rect x="1045.6" y="249.0" width="190.4" height="66" rx="8" fill="#EDFAF0" stroke="#1F883D" stroke-width="1.2"/>
+<rect x="1045.6" y="249.0" width="5" height="66" rx="2" fill="#1F883D"/>
+<text x="1059.6" y="271.0" font-size="13.5" font-weight="700" fill="#1F2328">Financial statements</text>
+<text x="1059.6" y="289.0" font-size="11.5" fill="#57606A">Paginated, print-ready</text>
+</g>
+<g><rect x="1045.6" y="331.0" width="190.4" height="66" rx="8" fill="#EDFAF0" stroke="#1F883D" stroke-width="1.2"/>
+<rect x="1045.6" y="331.0" width="5" height="66" rx="2" fill="#1F883D"/>
+<text x="1059.6" y="353.0" font-size="13.5" font-weight="700" fill="#1F2328">Excel analysis</text>
+<text x="1059.6" y="371.0" font-size="11.5" fill="#57606A">Live connection, pivot</text>
+</g>
+<path d="M234.4,159.0 L256.4,159.0 Q264.4,159.0 264.4,167.0 L264.4,192.0 Q264.4,200.0 272.4,200.0 L292.4,200.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M234.4,241.0 L256.4,241.0 Q264.4,241.0 264.4,233.0 L264.4,208.0 Q264.4,200.0 272.4,200.0 L292.4,200.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M234.4,323.0 L256.4,323.0 Q264.4,323.0 264.4,315.0 L264.4,208.0 Q264.4,200.0 272.4,200.0 L292.4,200.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M234.4,405.0 L256.4,405.0 Q264.4,405.0 264.4,397.0 L264.4,372.0 Q264.4,364.0 272.4,364.0 L292.4,364.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M389.6,233.0 L389.6,246.0" fill="none" stroke="#8C959F" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<path d="M484.8,200.0 L506.8,200.0 Q514.8,200.0 514.8,192.0 L514.8,167.0 Q514.8,159.0 522.8,159.0 L542.8,159.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M484.8,200.0 L506.8,200.0 Q514.8,200.0 514.8,208.0 L514.8,315.0 Q514.8,323.0 522.8,323.0 L542.8,323.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M484.8,364.0 L506.8,364.0 Q514.8,364.0 514.8,356.0 L514.8,249.0 Q514.8,241.0 522.8,241.0 L542.8,241.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M484.8,364.0 L506.8,364.0 Q514.8,364.0 514.8,372.0 L514.8,397.0 Q514.8,405.0 522.8,405.0 L542.8,405.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M735.2,159.0 L757.2,159.0 Q765.2,159.0 765.2,167.0 L765.2,192.0 Q765.2,200.0 773.2,200.0 L793.2,200.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M735.2,241.0 L757.2,241.0 Q765.2,241.0 765.2,233.0 L765.2,208.0 Q765.2,200.0 773.2,200.0 L793.2,200.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M735.2,323.0 L757.2,323.0 Q765.2,323.0 765.2,315.0 L765.2,290.0 Q765.2,282.0 773.2,282.0 L793.2,282.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M735.2,405.0 L757.2,405.0 Q765.2,405.0 765.2,397.0 L765.2,372.0 Q765.2,364.0 773.2,364.0 L793.2,364.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M985.6,200.0 L1043.6,200.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M985.6,200.0 L1007.6,200.0 Q1015.6,200.0 1015.6,208.0 L1015.6,274.0 Q1015.6,282.0 1023.6,282.0 L1043.6,282.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M985.6,200.0 L1007.6,200.0 Q1015.6,200.0 1015.6,208.0 L1015.6,356.0 Q1015.6,364.0 1023.6,364.0 L1043.6,364.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="32" y="482" width="1216" height="92" rx="10" fill="#FFF4EC" stroke="#BC4C00" stroke-dasharray="6 4"/>
+<text x="48" y="504" font-size="12" font-weight="700" letter-spacing="0.8" fill="#BC4C00">SECURITY, GOVERNANCE AND OPERATIONS</text>
+<rect x="48.0" y="516" width="227.2" height="46" rx="7" fill="#FFFFFF" stroke="#BC4C00" stroke-width="1"/>
+<text x="58.0" y="535" font-size="12.5" font-weight="700" fill="#1F2328">Entity + cost-center RLS</text>
+<text x="58.0" y="552" font-size="11" fill="#57606A">Segregation of duties</text>
+<rect x="287.2" y="516" width="227.2" height="46" rx="7" fill="#FFFFFF" stroke="#BC4C00" stroke-width="1"/>
+<text x="297.2" y="535" font-size="12.5" font-weight="700" fill="#1F2328">Reconciliation</text>
+<text x="297.2" y="552" font-size="11" fill="#57606A">Model totals = GL trial balance</text>
+<rect x="526.4" y="516" width="227.2" height="46" rx="7" fill="#FFFFFF" stroke="#BC4C00" stroke-width="1"/>
+<text x="536.4" y="535" font-size="12.5" font-weight="700" fill="#1F2328">Close calendar SLA</text>
+<text x="536.4" y="552" font-size="11" fill="#57606A">Freshness tied to period close</text>
+<rect x="765.6" y="516" width="227.2" height="46" rx="7" fill="#FFFFFF" stroke="#BC4C00" stroke-width="1"/>
+<text x="775.6" y="535" font-size="12.5" font-weight="700" fill="#1F2328">Key Vault</text>
+<text x="775.6" y="552" font-size="11" fill="#57606A">ERP service credentials</text>
+<rect x="1004.8" y="516" width="227.2" height="46" rx="7" fill="#FFFFFF" stroke="#BC4C00" stroke-width="1"/>
+<text x="1014.8" y="535" font-size="12.5" font-weight="700" fill="#1F2328">Audit + lineage</text>
+<text x="1014.8" y="552" font-size="11" fill="#57606A">Purview, versioned mappings</text>
+<text x="1248" y="600" text-anchor="end" font-size="11" fill="#57606A">Solid arrow: data flow. Dashed arrow: metadata, control or feedback flow.</text>
+</svg>

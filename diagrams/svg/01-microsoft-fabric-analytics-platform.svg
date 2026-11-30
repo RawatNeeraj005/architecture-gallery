@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 610" width="1280" height="610" role="img" aria-labelledby="t d" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+<title id="t">Microsoft Fabric Analytics Platform</title>
+<desc id="d">Sources flow through Data Factory, Mirroring, Eventstream and Shortcuts into OneLake bronze, silver and gold layers processed by Spark notebooks, served by Warehouse SQL, Direct Lake semantic models and Eventhouse, and consumed in Power BI, Excel, data science and APIs. Governance via Entra ID, Purview, Key Vault, Git and monitoring.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8C959F"/></marker><marker id="arrow-gov" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#BC4C00"/></marker></defs>
+<rect x="0" y="0" width="1280" height="610" fill="#FFFFFF"/>
+<text x="32" y="38" font-size="22" font-weight="700" fill="#1F2328">Microsoft Fabric Analytics Platform</text>
+<text x="32" y="62" font-size="13" fill="#57606A">End-to-end SaaS analytics on OneLake: ingest, medallion lakehouse, Direct Lake semantic models, Power BI</text>
+<rect x="32.0" y="78" width="214.4" height="378" rx="10" fill="#FAFBFC" stroke="#D0D7DE"/>
+<text x="139.2" y="101" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="0.8" fill="#57606A">SOURCES</text>
+<g><rect x="44.0" y="126.0" width="190.4" height="66" rx="8" fill="#F6F8FA" stroke="#57606A" stroke-width="1.2"/>
+<rect x="44.0" y="126.0" width="5" height="66" rx="2" fill="#57606A"/>
+<text x="58.0" y="148.0" font-size="13.5" font-weight="700" fill="#1F2328">Operational databases</text>
+<text x="58.0" y="166.0" font-size="11.5" fill="#57606A">Azure SQL, SQL Server,</text>
+<text x="58.0" y="181.0" font-size="11.5" fill="#57606A">PostgreSQL</text>
+</g>
+<g><rect x="44.0" y="208.0" width="190.4" height="66" rx="8" fill="#F6F8FA" stroke="#57606A" stroke-width="1.2"/>
+<rect x="44.0" y="208.0" width="5" height="66" rx="2" fill="#57606A"/>
+<text x="58.0" y="230.0" font-size="13.5" font-weight="700" fill="#1F2328">SaaS and REST APIs</text>
+<text x="58.0" y="248.0" font-size="11.5" fill="#57606A">CRM, ERP, marketing</text>
+<text x="58.0" y="263.0" font-size="11.5" fill="#57606A">platforms</text>
+</g>
+<g><rect x="44.0" y="290.0" width="190.4" height="66" rx="8" fill="#F6F8FA" stroke="#57606A" stroke-width="1.2"/>
+<rect x="44.0" y="290.0" width="5" height="66" rx="2" fill="#57606A"/>
+<text x="58.0" y="312.0" font-size="13.5" font-weight="700" fill="#1F2328">Files</text>
+<text x="58.0" y="330.0" font-size="11.5" fill="#57606A">Blob / ADLS / S3 / SFTP</text>
+<text x="58.0" y="345.0" font-size="11.5" fill="#57606A">drops</text>
+</g>
+<g><rect x="44.0" y="372.0" width="190.4" height="66" rx="8" fill="#F6F8FA" stroke="#57606A" stroke-width="1.2"/>
+<rect x="44.0" y="372.0" width="5" height="66" rx="2" fill="#57606A"/>
+<text x="58.0" y="394.0" font-size="13.5" font-weight="700" fill="#1F2328">Event streams</text>
+<text x="58.0" y="412.0" font-size="11.5" fill="#57606A">Event Hubs, IoT, app</text>
+<text x="58.0" y="427.0" font-size="11.5" fill="#57606A">telemetry</text>
+</g>
+<rect x="282.4" y="78" width="214.4" height="378" rx="10" fill="#FAFBFC" stroke="#D0D7DE"/>
+<text x="389.6" y="101" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="0.8" fill="#57606A">INGEST</text>
+<g><rect x="294.4" y="126.0" width="190.4" height="66" rx="8" fill="#EEF5FF" stroke="#0969DA" stroke-width="1.2"/>
+<rect x="294.4" y="126.0" width="5" height="66" rx="2" fill="#0969DA"/>
+<text x="308.4" y="148.0" font-size="13.5" font-weight="700" fill="#1F2328">Data Factory pipelines</text>
+<text x="308.4" y="166.0" font-size="11.5" fill="#57606A">Copy + orchestration,</text>
+<text x="308.4" y="181.0" font-size="11.5" fill="#57606A">metadata-driven</text>
+</g>
+<g><rect x="294.4" y="208.0" width="190.4" height="66" rx="8" fill="#EEF5FF" stroke="#0969DA" stroke-width="1.2"/>
+<rect x="294.4" y="208.0" width="5" height="66" rx="2" fill="#0969DA"/>
+<text x="308.4" y="230.0" font-size="13.5" font-weight="700" fill="#1F2328">Mirroring</text>
+<text x="308.4" y="248.0" font-size="11.5" fill="#57606A">Near real-time DB replicas</text>
+<text x="308.4" y="263.0" font-size="11.5" fill="#57606A">as Delta</text>
+</g>
+<g><rect x="294.4" y="290.0" width="190.4" height="66" rx="8" fill="#EEF5FF" stroke="#0969DA" stroke-width="1.2"/>
+<rect x="294.4" y="290.0" width="5" height="66" rx="2" fill="#0969DA"/>
+<text x="308.4" y="312.0" font-size="13.5" font-weight="700" fill="#1F2328">Shortcuts</text>
+<text x="308.4" y="330.0" font-size="11.5" fill="#57606A">Zero-copy ADLS / S3 /</text>
+<text x="308.4" y="345.0" font-size="11.5" fill="#57606A">OneLake</text>
+</g>
+<g><rect x="294.4" y="372.0" width="190.4" height="66" rx="8" fill="#EEF5FF" stroke="#0969DA" stroke-width="1.2"/>
+<rect x="294.4" y="372.0" width="5" height="66" rx="2" fill="#0969DA"/>
+<text x="308.4" y="394.0" font-size="13.5" font-weight="700" fill="#1F2328">Eventstream</text>
+<text x="308.4" y="412.0" font-size="11.5" fill="#57606A">Real-time capture and</text>
+<text x="308.4" y="427.0" font-size="11.5" fill="#57606A">routing</text>
+</g>
+<rect x="532.8" y="78" width="214.4" height="378" rx="10" fill="#FAFBFC" stroke="#D0D7DE"/>
+<text x="640.0" y="101" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="0.8" fill="#57606A">ONELAKE (DELTA)</text>
+<g><rect x="544.8" y="126.0" width="190.4" height="66" rx="8" fill="#FBF1E6" stroke="#9A5B13" stroke-width="1.2"/>
+<rect x="544.8" y="126.0" width="5" height="66" rx="2" fill="#9A5B13"/>
+<text x="558.8" y="148.0" font-size="13.5" font-weight="700" fill="#1F2328">Bronze lakehouse</text>
+<text x="558.8" y="166.0" font-size="11.5" fill="#57606A">Raw, append-only, as</text>
+<text x="558.8" y="181.0" font-size="11.5" fill="#57606A">received</text>
+</g>
+<g><rect x="544.8" y="208.0" width="190.4" height="66" rx="8" fill="#F3F4F6" stroke="#6E7781" stroke-width="1.2"/>
+<rect x="544.8" y="208.0" width="5" height="66" rx="2" fill="#6E7781"/>
+<text x="558.8" y="230.0" font-size="13.5" font-weight="700" fill="#1F2328">Silver lakehouse</text>
+<text x="558.8" y="248.0" font-size="11.5" fill="#57606A">Cleansed, deduplicated,</text>
+<text x="558.8" y="263.0" font-size="11.5" fill="#57606A">conformed</text>
+</g>
+<g><rect x="544.8" y="290.0" width="190.4" height="66" rx="8" fill="#FFF8DB" stroke="#B08800" stroke-width="1.2"/>
+<rect x="544.8" y="290.0" width="5" height="66" rx="2" fill="#B08800"/>
+<text x="558.8" y="312.0" font-size="13.5" font-weight="700" fill="#1F2328">Gold lakehouse</text>
+<text x="558.8" y="330.0" font-size="11.5" fill="#57606A">Star schemas, KPI tables;</text>
+<text x="558.8" y="345.0" font-size="11.5" fill="#57606A">or Warehouse</text>
+</g>
+<g><rect x="544.8" y="372.0" width="190.4" height="66" rx="8" fill="#EAF7F2" stroke="#1A7F64" stroke-width="1.2"/>
+<rect x="544.8" y="372.0" width="5" height="66" rx="2" fill="#1A7F64"/>
+<text x="558.8" y="394.0" font-size="13.5" font-weight="700" fill="#1F2328">Eventhouse (KQL)</text>
+<text x="558.8" y="412.0" font-size="11.5" fill="#57606A">Hot real-time analytics</text>
+</g>
+<rect x="783.2" y="78" width="214.4" height="378" rx="10" fill="#FAFBFC" stroke="#D0D7DE"/>
+<text x="890.4" y="101" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="0.8" fill="#57606A">SERVE</text>
+<g><rect x="795.2" y="126.0" width="190.4" height="66" rx="8" fill="#F4F0FC" stroke="#6639BA" stroke-width="1.2"/>
+<rect x="795.2" y="126.0" width="5" height="66" rx="2" fill="#6639BA"/>
+<text x="809.2" y="148.0" font-size="13.5" font-weight="700" fill="#1F2328">Spark notebooks</text>
+<text x="809.2" y="166.0" font-size="11.5" fill="#57606A">PySpark transforms bronze</text>
+<text x="809.2" y="181.0" font-size="11.5" fill="#57606A">to gold</text>
+</g>
+<g><rect x="795.2" y="208.0" width="190.4" height="66" rx="8" fill="#F6F1FF" stroke="#8250DF" stroke-width="1.2"/>
+<rect x="795.2" y="208.0" width="5" height="66" rx="2" fill="#8250DF"/>
+<text x="809.2" y="230.0" font-size="13.5" font-weight="700" fill="#1F2328">SQL analytics endpoint</text>
+<text x="809.2" y="248.0" font-size="11.5" fill="#57606A">T-SQL views, warehouse</text>
+<text x="809.2" y="263.0" font-size="11.5" fill="#57606A">procs</text>
+</g>
+<g><rect x="795.2" y="290.0" width="190.4" height="66" rx="8" fill="#F6F1FF" stroke="#8250DF" stroke-width="1.2"/>
+<rect x="795.2" y="290.0" width="5" height="66" rx="2" fill="#8250DF"/>
+<text x="809.2" y="312.0" font-size="13.5" font-weight="700" fill="#1F2328">Semantic models</text>
+<text x="809.2" y="330.0" font-size="11.5" fill="#57606A">Direct Lake, RLS,</text>
+<text x="809.2" y="345.0" font-size="11.5" fill="#57606A">certified measures</text>
+</g>
+<g><rect x="795.2" y="372.0" width="190.4" height="66" rx="8" fill="#F6F1FF" stroke="#8250DF" stroke-width="1.2"/>
+<rect x="795.2" y="372.0" width="5" height="66" rx="2" fill="#8250DF"/>
+<text x="809.2" y="394.0" font-size="13.5" font-weight="700" fill="#1F2328">Data Activator</text>
+<text x="809.2" y="412.0" font-size="11.5" fill="#57606A">Rules and alerts on</text>
+<text x="809.2" y="427.0" font-size="11.5" fill="#57606A">streams / KPIs</text>
+</g>
+<rect x="1033.6" y="78" width="214.4" height="378" rx="10" fill="#FAFBFC" stroke="#D0D7DE"/>
+<text x="1140.8" y="101" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="0.8" fill="#57606A">CONSUME</text>
+<g><rect x="1045.6" y="126.0" width="190.4" height="66" rx="8" fill="#EDFAF0" stroke="#1F883D" stroke-width="1.2"/>
+<rect x="1045.6" y="126.0" width="5" height="66" rx="2" fill="#1F883D"/>
+<text x="1059.6" y="148.0" font-size="13.5" font-weight="700" fill="#1F2328">Power BI apps</text>
+<text x="1059.6" y="166.0" font-size="11.5" fill="#57606A">Reports, dashboards,</text>
+<text x="1059.6" y="181.0" font-size="11.5" fill="#57606A">paginated</text>
+</g>
+<g><rect x="1045.6" y="208.0" width="190.4" height="66" rx="8" fill="#EDFAF0" stroke="#1F883D" stroke-width="1.2"/>
+<rect x="1045.6" y="208.0" width="5" height="66" rx="2" fill="#1F883D"/>
+<text x="1059.6" y="230.0" font-size="13.5" font-weight="700" fill="#1F2328">Excel</text>
+<text x="1059.6" y="248.0" font-size="11.5" fill="#57606A">Analyze in Excel, live</text>
+<text x="1059.6" y="263.0" font-size="11.5" fill="#57606A">connection</text>
+</g>
+<g><rect x="1045.6" y="290.0" width="190.4" height="66" rx="8" fill="#EDFAF0" stroke="#1F883D" stroke-width="1.2"/>
+<rect x="1045.6" y="290.0" width="5" height="66" rx="2" fill="#1F883D"/>
+<text x="1059.6" y="312.0" font-size="13.5" font-weight="700" fill="#1F2328">Data science</text>
+<text x="1059.6" y="330.0" font-size="11.5" fill="#57606A">ML models, MLflow in</text>
+<text x="1059.6" y="345.0" font-size="11.5" fill="#57606A">Fabric</text>
+</g>
+<g><rect x="1045.6" y="372.0" width="190.4" height="66" rx="8" fill="#EDFAF0" stroke="#1F883D" stroke-width="1.2"/>
+<rect x="1045.6" y="372.0" width="5" height="66" rx="2" fill="#1F883D"/>
+<text x="1059.6" y="394.0" font-size="13.5" font-weight="700" fill="#1F2328">Downstream systems</text>
+<text x="1059.6" y="412.0" font-size="11.5" fill="#57606A">APIs, exports, reverse ETL</text>
+</g>
+<path d="M234.4,159.0 L256.4,159.0 Q264.4,159.0 264.4,167.0 L264.4,233.0 Q264.4,241.0 272.4,241.0 L292.4,241.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M234.4,159.0 L292.4,159.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M234.4,241.0 L256.4,241.0 Q264.4,241.0 264.4,233.0 L264.4,167.0 Q264.4,159.0 272.4,159.0 L292.4,159.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M234.4,323.0 L292.4,323.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M234.4,405.0 L292.4,405.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M484.8,159.0 L542.8,159.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M484.8,241.0 L506.8,241.0 Q514.8,241.0 514.8,233.0 L514.8,167.0 Q514.8,159.0 522.8,159.0 L542.8,159.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M484.8,323.0 L506.8,323.0 Q514.8,323.0 514.8,315.0 L514.8,167.0 Q514.8,159.0 522.8,159.0 L542.8,159.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M484.8,405.0 L542.8,405.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M640.0,192.0 L640.0,205.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M640.0,274.0 L640.0,287.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M795.2,169.0 L773.2,169.0 Q765.2,169.0 765.2,177.0 L765.2,243.0 Q765.2,251.0 757.2,251.0 L737.2,251.0" fill="none" stroke="#8C959F" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<path d="M735.2,323.0 L757.2,323.0 Q765.2,323.0 765.2,315.0 L765.2,249.0 Q765.2,241.0 773.2,241.0 L793.2,241.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M735.2,323.0 L793.2,323.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M735.2,405.0 L793.2,405.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M985.6,323.0 L1007.6,323.0 Q1015.6,323.0 1015.6,315.0 L1015.6,167.0 Q1015.6,159.0 1023.6,159.0 L1043.6,159.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M985.6,323.0 L1007.6,323.0 Q1015.6,323.0 1015.6,315.0 L1015.6,249.0 Q1015.6,241.0 1023.6,241.0 L1043.6,241.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M985.6,241.0 L1007.6,241.0 Q1015.6,241.0 1015.6,249.0 L1015.6,315.0 Q1015.6,323.0 1023.6,323.0 L1043.6,323.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M985.6,241.0 L1007.6,241.0 Q1015.6,241.0 1015.6,249.0 L1015.6,397.0 Q1015.6,405.0 1023.6,405.0 L1043.6,405.0" fill="none" stroke="#8C959F" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M985.6,405.0 L1007.6,405.0 Q1015.6,405.0 1015.6,397.0 L1015.6,167.0 Q1015.6,159.0 1023.6,159.0 L1043.6,159.0" fill="none" stroke="#8C959F" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<rect x="32" y="482" width="1216" height="92" rx="10" fill="#FFF4EC" stroke="#BC4C00" stroke-dasharray="6 4"/>
+<text x="48" y="504" font-size="12" font-weight="700" letter-spacing="0.8" fill="#BC4C00">SECURITY, GOVERNANCE AND OPERATIONS</text>
+<rect x="48.0" y="516" width="227.2" height="46" rx="7" fill="#FFFFFF" stroke="#BC4C00" stroke-width="1"/>
+<text x="58.0" y="535" font-size="12.5" font-weight="700" fill="#1F2328">Entra ID + workspace roles</text>
+<text x="58.0" y="552" font-size="11" fill="#57606A">Admin / Member / Contributor / Viewer</text>
+<rect x="287.2" y="516" width="227.2" height="46" rx="7" fill="#FFFFFF" stroke="#BC4C00" stroke-width="1"/>
+<text x="297.2" y="535" font-size="12.5" font-weight="700" fill="#1F2328">Purview</text>
+<text x="297.2" y="552" font-size="11" fill="#57606A">Catalog, lineage, sensitivity labels</text>
+<rect x="526.4" y="516" width="227.2" height="46" rx="7" fill="#FFFFFF" stroke="#BC4C00" stroke-width="1"/>
+<text x="536.4" y="535" font-size="12.5" font-weight="700" fill="#1F2328">Azure Key Vault</text>
+<text x="536.4" y="552" font-size="11" fill="#57606A">Connection secrets, no keys in code</text>
+<rect x="765.6" y="516" width="227.2" height="46" rx="7" fill="#FFFFFF" stroke="#BC4C00" stroke-width="1"/>
+<text x="775.6" y="535" font-size="12.5" font-weight="700" fill="#1F2328">Git + deployment pipelines</text>
+<text x="775.6" y="552" font-size="11" fill="#57606A">Dev / Test / Prod workspaces</text>
+<rect x="1004.8" y="516" width="227.2" height="46" rx="7" fill="#FFFFFF" stroke="#BC4C00" stroke-width="1"/>
+<text x="1014.8" y="535" font-size="12.5" font-weight="700" fill="#1F2328">Capacity monitoring</text>
+<text x="1014.8" y="552" font-size="11" fill="#57606A">Metrics app, alerts, CU budgets</text>
+<text x="1248" y="600" text-anchor="end" font-size="11" fill="#57606A">Solid arrow: data flow. Dashed arrow: metadata, control or feedback flow.</text>
+</svg>

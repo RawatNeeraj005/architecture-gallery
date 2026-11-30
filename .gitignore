@@ -1,0 +1,10 @@
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local tooling for rendering diagrams
+node_modules/
+*.png.tmp
+.env
