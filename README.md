@@ -11,7 +11,7 @@ scalability and cost notes, and when-to-use trade-offs.
 > no figures in them describe a real deployment. Hands-on implementations built on public
 > Kaggle datasets live in the sibling repositories linked below.
 
-[LINKEDIN_URL] - [EMAIL] - Portfolio: https://rawatneeraj005.github.io/portfolio-website/
+[LINKEDIN_URL] - [EMAIL] - Portfolio: https://rawatneeraj005.github.io/
 
 ## Gallery
 
