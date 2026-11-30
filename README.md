@@ -6,7 +6,7 @@ each with a diagram, component descriptions, data flow, security and governance,
 scalability and cost notes, and when-to-use trade-offs.
 
 > **Portfolio reference material.** These are generic reference designs written by
-> [YOUR NAME] (Senior Analytics Engineer / BI Developer / Microsoft Fabric Analytics
+> Neeraj Rawat (Senior Analytics Engineer / BI Developer / Microsoft Fabric Analytics
 > Engineer, 8+ years). They are not diagrams of any employer's or client's systems, and
 > no figures in them describe a real deployment. Hands-on implementations built on public
 > Kaggle datasets live in the sibling repositories linked below.
