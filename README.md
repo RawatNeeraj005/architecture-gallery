@@ -6,12 +6,12 @@ each with a diagram, component descriptions, data flow, security and governance,
 scalability and cost notes, and when-to-use trade-offs.
 
 > **Portfolio reference material.** These are generic reference designs written by
-> Neeraj Rawat (Senior Analytics Engineer / BI Developer / Microsoft Fabric Analytics
-> Engineer, 8+ years). They are not diagrams of any employer's or client's systems, and
+> Neeraj Rawat (AI-Driven Data & Analytics Architect and Microsoft Fabric Specialist,
+> 8+ years in BI and analytics engineering). They are not diagrams of any employer's or client's systems, and
 > no figures in them describe a real deployment. Hands-on implementations built on public
 > Kaggle datasets live in the sibling repositories linked below.
 
-[LINKEDIN_URL] - [EMAIL] - Portfolio: https://rawatneeraj005.github.io/
+Author: **Neeraj Rawat** · AI-Driven Data & Analytics Architect · Microsoft Fabric Specialist · [Portfolio site](https://rawatneeraj005.github.io/) · [All projects](https://github.com/RawatNeeraj005)
 
 ## Gallery
 
@@ -198,3 +198,6 @@ architecture-gallery/
 
 Validation: every Mermaid block was rendered with `@mermaid-js/mermaid-cli` 11.4.2 and every
 SVG was parsed as XML and rendered in headless Chrome to check layout and text fit.
+
+---
+<sub>Part of <b>Neeraj Rawat's</b> data & AI portfolio. Hands-on implementations live on <a href="https://github.com/RawatNeeraj005">RawatNeeraj005</a>; flagship reference architectures (Microsoft Fabric, AI conversational BI, manufacturing, AWS) live on <a href="https://github.com/NeerajRawatDataAnalyst">NeerajRawatDataAnalyst</a>. All datasets in this repository are synthetic or public samples; no employer or client data is used.</sub>
